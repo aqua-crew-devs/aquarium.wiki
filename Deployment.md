@@ -2,4 +2,4 @@ The project will be run on a Kubernetes cluster on Digital Ocean. In order to is
 
 ## Test Environment
 
-mongodb: mongo://mongo-test:27107
+mongodb: `mongo://mongo-test:27107`
